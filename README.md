@@ -1,6 +1,6 @@
 # Social Media Marketing and Management
 
-A 5-day training deck (96 slides) by Legal Support Help for staff who support US law firms.
+A 5-day training deck (132 slides) by Legal Support Help for staff who support US law firms.
 
 ## Open the course
 
@@ -21,9 +21,9 @@ As on the Closing Specialist track, a day is three separate pages, linked in ord
 | --- | --- |
 | 1 | Foundations and rules |
 | 2 | Platforms and strategy |
-| 3 | Content creation |
+| 3 | Content creation: copywriting, blogging, vlogging, posts and short video |
 | 4 | Community, reviews and crisis |
-| 5 | Ads, analytics and capstone |
+| 5 | Ads, analytics, the full marketing plan and capstone |
 
 - `public/slides.js`: every slide and the list of days. Edit the lessons here.
 - `public/track.js`, `track.css`, `slide.css`, `deck.css`: how the page and the slides look
