@@ -1,6 +1,6 @@
 # Social Media Marketing and Management
 
-A 5-day training deck (101 slides) by Legal Support Help for staff who support US law firms.
+A 5-day training deck (96 slides) by Legal Support Help for staff who support US law firms.
 
 ## Open the course
 
@@ -8,6 +8,10 @@ Sign in to the LSH Training Portal and open **Social Media Management Track** fr
 
 - Next slide or show a knowledge check answer: right arrow, Page Down or click
 - Back: left arrow or Page Up
+
+## How a day runs
+
+The Closing Specialist format: Day card, Objectives, Training Agenda, the modules with their practices, the Knowledge Check (pass mark 80), then Day Complete. Answers and scores are kept in the trainee's own browser.
 
 ## Contents
 
