@@ -9,6 +9,8 @@
   "vars": {
     "TOOL": "socialtrack",
     "PREFIX": "socialtrack:",
+    "STAFF_TOPIC": "STAFF SOCIAL MEDIA MANAGEMENT",
+    "STAFF_PREFIX": "socialstaff:",
     "TITLE": "Social Media Management Track"
   },
   "assets": {
